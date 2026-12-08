@@ -16,6 +16,7 @@ APP = {
     "contabilita": ("#3d5a80", "1f3e0"),
     # VisualFinance: nessuna emoji adatta, un disegno fatto qui (mondo + barre), scelto da Marco il 14/11/2026
     "visualfinance": ("#4b5694", "disegno-mondo-barre"),
+    "eventi": ("#7a4a6e", "1f39f"),
 }
 LATO = 1024  # si disegna grande e poi si riduce, così i bordi sono morbidi
 

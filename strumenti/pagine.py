@@ -22,6 +22,8 @@ APP = [
      "https://script.google.com/macros/s/AKfycbwAJio7woQirvidr26X9C37XtB7m9uU49J13WhWdP1Xv6lyC5-wXlOL8q0bdjclRB5o/exec"),
     ("visualfinance", "VisualFinance", "#4b5694", "#a4acdf", "🌍",
      "https://script.google.com/macros/s/AKfycbxRIxP-_Nq2EMBZPkCISCb7ZCnmBUdOyPvCQ6grkNSTTIFb5CEVgluct2GgN0CrDh2k/exec"),
+    ("eventi", "Eventi", "#7a4a6e", "#d6a3c9", "🎟️",
+     "https://script.google.com/macros/s/AKfycbznW9l0ENPyroxT4teZ2DPNlnV1nGu2zKHPKfg916wzGNVMIv9EdRQ6BlNZ-V6gQcvyUQ/exec"),
 ]
 
 STILE = """
