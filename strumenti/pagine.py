@@ -2,8 +2,11 @@
 
 Uso:  python3 strumenti/pagine.py
 Perché esistono: le app sono web app di Google Apps Script e vivono tutte su script.google.com, dove non si può
-scegliere l'icona per la schermata Home. Una pagina di avvio ha la sua icona; aggiunta alla schermata Home (o al
-Dock del Mac, o ai Preferiti) apre subito l'app vera.
+scegliere l'icona per la schermata Home. Una pagina di avvio ha la sua icona; aggiunta alla schermata Home
+dell'iPhone apre subito l'app vera.
+Dock del Mac: NON da qui, ma dall'indirizzo diretto dell'app (pulsante «Apri»). Il 19/12/2026 «Eventi», l'unica messa
+nel Dock da questa pagina, si apriva dentro l'app Contabilità (causa probabile: il passaggio da github.io a
+script.google.com, che il Mac affida a un'altra app web). Risolto reinstallando le due app dall'indirizzo diretto.
 Trucco: appena la pagina si apre, il suo indirizzo diventa «…/?apri». Quello che si aggiunge alla schermata Home è
 quindi «…/?apri», e da lì la pagina passa subito all'app. Aperta senza «?apri» invece si ferma e mostra come fare.
 Nelle pagine non ci sono dati: solo il nome dell'app, l'icona e l'indirizzo (le app si aprono solo con l'account
@@ -84,7 +87,8 @@ def pagina_app(cartella, nome, chiaro, scuro, emoji, indirizzo):
     <p>In Safari, da questa pagina: tasto <b>Condividi</b> (il quadrato con la freccia) →
       <b>Aggiungi alla schermata Home</b> → <b>Aggiungi</b>. Sulla schermata Home compare questa icona.</p>
     <h2>Come app sul Mac</h2>
-    <p>In Safari, da questa pagina: menu <b>File</b> → <b>Aggiungi al Dock…</b> → <b>Aggiungi</b>.
+    <p>In Safari: prima il pulsante <b>Apri {nome}</b> qui sopra e, <b>quando l'app è aperta</b>, menu <b>File</b> →
+      <b>Aggiungi al Dock…</b> → <b>Aggiungi</b>. Non da questa pagina: nel Dock potrebbe aprirsi un'altra app.
       La prima volta può chiedere di entrare con l'account Google.</p>
     <p class="tenue">L'app si apre solo con l'account Google autorizzato. Questa pagina non contiene dati.</p>
   </div>
@@ -118,8 +122,8 @@ def pagina_iniziale():
 <body>
 <main>
   <h1>App di casa</h1>
-  <p class="tenue">Ogni app ha la sua pagina: da lì si aggiunge alla schermata Home dell'iPhone o al Dock del Mac,
-    con la sua icona.</p>
+  <p class="tenue">Ogni app ha la sua pagina: da lì si aggiunge alla schermata Home dell'iPhone con la sua icona,
+    e si trovano le istruzioni per il Dock del Mac.</p>
   <div class="elenco">
 {righe}
   </div>
